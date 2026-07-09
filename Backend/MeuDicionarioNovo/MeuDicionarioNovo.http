@@ -1,6 +1,0 @@
-@MeuDicionarioNovo_HostAddress = http://localhost:5220
-
-GET {{MeuDicionarioNovo_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
