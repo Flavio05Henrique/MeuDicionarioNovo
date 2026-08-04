@@ -1,0 +1,110 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+// :root {
+//   --bg-principal: #F8FAFC;
+//   --bg-surface: #FFFFFF;
+//   --primary: #0284C7;
+//   --primary-hover: #0369A1;
+//   --text-main: #1E293B;
+//   --text-muted: #64748B;
+//   --border-color: #E2E8F0;
+//   --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+//   --font-family-base: "Nunito", sans-serif;
+// }
+
+// .dark-theme {
+//   --bg-principal: #0F172A;
+//   --bg-surface: #1E293B;
+//   --primary: #38BDF8;
+//   --primary-hover: #7DD3FC;
+//   --text-main: #F8FAFC;
+//   --text-muted: #94A3B8;
+//   --border-color: #334155;
+//   --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+// }
+
+// Azuis (Brand / Primary Scale)
+$blue-50:  #f3f9ff;
+$blue-100: #deefff;
+$blue-200: #092b50;
+$blue-300: #7bb2e8;
+$blue-400: #59a3ff;
+$blue-500: #2578f6; // Cor Principal / Accent (Light Mode)
+$blue-600: #135bd8;
+$blue-700: #1048b2;
+$blue-800: #123c8e;
+$blue-900: #153470;
+
+// Neutros / Escuros (Dark Base)
+$slate-950: #0a0f1d; // Fundo principal no Dark Mode
+$slate-900: #0f172a; // Superfícies elevadas (Cards) no Dark Mode
+$slate-800: #1e293b; // Bordas / Inputs no Dark Mode
+$slate-700: #334155;
+$slate-400: #94a3b8; // Texto secundário no Dark Mode
+
+// Neutros / Claros (Light Base)
+$white:     #ffffff; // Fundo de cards no Light Mode
+$gray-50:   #f8fafc; // Fundo principal no Light Mode
+$gray-200:  #e2e8f0; // Bordas / Divisores no Light Mode
+$gray-600:  #475569; // Texto secundário no Light Mode
+$gray-900:  #0f172a; // Texto principal no Light Mode
+
+
+// ==========================================
+// 2. TEMAS SEMÂNTICOS (Light & Dark)
+// ==========================================
+
+// Tema Claro (Padrão)
+:root {
+  // Fundos (Backgrounds)
+  --bg-primary: #{$blue-100};
+  --bg-surface: #{$blue-50};
+  --bg-subtle: #{$blue-50};
+
+  // Textos
+  --text-primary: #{$blue-200};
+  --text-secondary: #{$gray-600};
+  --text-on-accent: #{$white};
+
+  // Destaques e Ações (Blue Accent)
+  --accent-primary: #{$blue-500};
+  --accent-hover: #{$blue-200};
+  --accent-hover-internal: #{$blue-100};
+  --accent-light: #{$blue-100};
+
+  // Bordas e Linhas
+  --border-color: #{$gray-200};
+  --border-focus: #{$blue-400};
+  
+  // Sombras
+  --shadow-color: rgba(15, 23, 42, 0.08);
+
+  --font-family-base: "Nunito", sans-serif;
+}
+
+// Tema Escuro (Ativado por preferência do sistema ou classe .dark-mode)
+
+.dark-theme {
+  // Fundos (Backgrounds)
+  --bg-primary: #{$slate-950};
+  --bg-surface: #{$slate-900};
+  --bg-subtle: #{$slate-800};
+
+  // Textos
+  --text-primary: #{$white};
+  --text-secondary: #{$slate-400};
+  --text-on-accent: #{$white};
+
+  // Destaques e Ações (Blue Accent adaptado para escuro)
+  --accent-primary: #{$blue-400}; // Um tom ligeiramente mais claro para destacar no fundo escuro
+  --accent-hover: #{$blue-300};
+  --accent-light: #{$slate-800};
+
+  // Bordas e Linhas
+  --border-color: #{$slate-800};
+  --border-focus: #{$blue-300};
+
+  // Sombras
+  --shadow-color: rgba(0, 0, 0, 0.4);
+}

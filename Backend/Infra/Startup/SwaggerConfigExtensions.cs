@@ -11,7 +11,9 @@ namespace MeuDicionarioNovo.Infra.Startup
                 options.SwaggerDoc("v1", new OpenApiInfo()
                 {
                     Title = "MeuDicinarioNovo",
-                    Description = "Base para criação de apis",
+                    Version = "v1",
+                    Description = "API para auxílio no estudo de idiomas.",
+
                 });
                 options.CustomSchemaIds(type =>
                 {

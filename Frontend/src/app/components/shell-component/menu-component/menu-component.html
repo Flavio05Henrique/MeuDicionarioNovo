@@ -1,0 +1,44 @@
+<nav class="nav-bar" [class]="isMenuOpen() ? 'menu-open' : 'menu-close'">
+  <div class="nav-container">
+    <div class="header">
+      <span *ngIf="isMenuOpen()">MeuDicionário</span>
+      <button (click)="toggleDarkMode()" *ngIf="isMenuOpen()">
+        <lucide-icon [img]="sun" [size]="iconSize" class="icon" *ngIf="!isDarkMode()"></lucide-icon>
+        <lucide-icon [img]="moon" [size]="iconSize" class="icon" *ngIf="isDarkMode()"></lucide-icon>
+      </button>
+      <button (click)="toggleMenu()">
+        <lucide-icon [img]="menu" [size]="iconSize" class="icon"></lucide-icon>
+      </button>
+    </div>
+
+    <ul class="nav-menu" [ngClass]="{'active': isMenuOpen}">
+      <li class="nav-item">
+        <a routerLink="/words" 
+           routerLinkActive="active-link" 
+           [routerLinkActiveOptions]="{exact: true}"
+           class="nav-links">
+            <lucide-icon [img]="bookOpenText" [size]="iconSize" class="icon"></lucide-icon>
+            <span>Palavras</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a routerLink="/texts" 
+           routerLinkActive="active-link" 
+           class="nav-links">
+            <lucide-icon [img]="fileText" [size]="iconSize" class="icon"></lucide-icon>
+            <span>Textos</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a routerLink="/tasks" 
+           routerLinkActive="active-link" 
+           class="nav-links">
+            <lucide-icon [img]="listToDo" [size]="iconSize" class="icon"></lucide-icon>
+            <span>Tarefaz</span>
+        </a>
+      </li>
+    </ul>
+
+    
+  </div>
+</nav>
