@@ -1,0 +1,21 @@
+<form [formGroup]="form" class="form">
+    <app-input-component 
+        type="text" 
+        label="Palavra" 
+        placeholder="Digite uma nova ..." 
+        formControlName="word" 
+        class="input">
+        @if( word.touched && word.hasError('required')) { <app-input-error-component errorMessage="Campo obrigatório"/> } 
+    </app-input-component>
+
+    <app-input-component 
+        type="text-area" 
+        label="Descrição" 
+        placeholder="Descreva sua palavra ..." 
+        formControlName="description" 
+        class="input">
+        @if( description.touched && description.hasError('required')) { <app-input-error-component errorMessage="Campo obrigatório"/> } 
+    </app-input-component>
+
+    <button type="submit" class="bnt bnt-confirm">Confirmar</button>
+</form>

@@ -7,3 +7,32 @@
     box-sizing: border-box;
     color: var(--text-primary);
 }
+
+.bnt {
+    position: relative;
+    color: var(--text-primary);
+    background-color: var(--bg-surface);
+    font-size: .7rem;
+    border: none;
+    padding: 2px 6px;
+    border-radius: 5px;
+    cursor: pointer;
+
+    .icon {
+        transform: translate(-50%,-50%);
+        position: absolute;
+        top: 50%;
+        left: 50%;
+    }
+
+    &:hover {
+        color: var(--c-focus);
+        background-color: var(--bg-surface);
+        box-shadow: var(--shadow-focus);
+    }
+}
+
+.bnt-confirm {
+    color: white;
+    background-color: var(--bg-bnt);
+}

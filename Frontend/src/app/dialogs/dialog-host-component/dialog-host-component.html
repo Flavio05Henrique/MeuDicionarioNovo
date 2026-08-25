@@ -1,0 +1,9 @@
+@if (dialog.isOpen()) {
+    <div class="backdrop" (click)="dialog.close()">
+        <div class="modal-box" (click)="$event.stopPropagation()">
+            <main class="modal-body">
+                <ng-container *ngComponentOutlet="dialog.componentToRender()"></ng-container>
+            </main>
+        </div>
+    </div>
+}

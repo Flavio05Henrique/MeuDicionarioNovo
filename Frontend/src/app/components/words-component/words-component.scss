@@ -1,0 +1,39 @@
+header {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    width: 100%;
+
+    .input-search {
+        ::ng-deep {
+            .custom-input-group {
+                --input-height: 18px;
+
+                width: 300px;
+            }
+    
+            .error-content {
+                display: none !important;
+            }
+        }
+    }
+    
+    .bnt-add {
+        width: 25px;
+        height: 25px;
+        border-radius: 999px;
+        border: 1px solid var(--text-primary);
+        margin-top: 3px;
+        transition: .2s;
+    
+        &:hover {
+            border: 1px solid var(--c-focus);
+
+            ::ng-deep {
+                svg {
+                    stroke: var(--c-focus);
+                }
+            }
+        }
+    }
+}

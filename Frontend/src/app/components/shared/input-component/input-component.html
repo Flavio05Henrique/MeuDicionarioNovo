@@ -1,0 +1,49 @@
+<div class="custom-input-group" [class.disabled]="isDisabled()">
+    @if (label()) {
+        <label class="lb">{{ label() }}</label>
+    }
+
+    <div class="fiel" [class]="fieldParts()" >
+        @switch(type()) {
+            @case ('search') {
+                <div class="icon-content">
+                    <lucide-icon [img]="search" class="icon"></lucide-icon>
+                </div>
+                <ng-container *ngTemplateOutlet="inputItem"></ng-container>
+            }
+            @case ('text-area') {
+                <textarea
+                    [value]="value()"
+                    [placeholder]="placeholder()"
+                    [disabled]="isDisabled()"
+                    (input)="onInput($event)"
+                    (blur)="onBlur()"
+                    class="input-field textarea-field"
+                ></textarea>
+            }
+            @default {
+                <ng-container *ngTemplateOutlet="inputItem"></ng-container>
+            }
+        }
+        
+        <button *ngIf="isClear() && hasValue()" (click)="writeValue('')">
+            <lucide-icon [img]="x" class="icon"></lucide-icon>
+        </button>
+    </div>
+
+    <div class="error-content">
+        <ng-content></ng-content>
+    </div>
+</div>
+
+<ng-template #inputItem>
+    <input
+        [type]="type()"
+        [value]="value()"
+        [placeholder]="placeholder()"
+        [disabled]="isDisabled()"
+        (input)="onInput($event)"
+        (blur)="onBlur()"
+        class="input-field"
+    />
+</ng-template>

@@ -1,1 +1,6 @@
-<p>words-component works!</p>
+<header>
+    <app-input-component type="search" placeholder="Busque por uma palavra" class="input-search"></app-input-component>
+    <button class="bnt bnt-add" (click)="openAddWord()">
+        <lucide-icon [img]="plus" class="icon" [size]="16"></lucide-icon>
+    </button>
+</header>

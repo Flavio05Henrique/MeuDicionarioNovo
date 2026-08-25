@@ -19,7 +19,11 @@ export const routes: Routes = [
         loadComponent: () => import('./components/tasks-component/tasks-component').then(m => m.TasksComponent)
     },
     {
-        path: '**',
+        path: 'not-found',
         loadComponent: () => import('./components/not-found-component/not-found-component').then(m => m.NotFoundComponent)
+    },
+    {
+        path: '**',
+        redirectTo: 'not-found'
     },
 ];
